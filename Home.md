@@ -5,3 +5,6 @@ Welcome to the CS5610-Project wiki!
 <br/>
 <br/>GitHub Link: https://github.com/laurazha/CS5610-Project 
 <br/>Heroku Link: https://cs5610-project-xiaoshuang.herokuapp.com
+<br/>
+<br/>Go to Project page for project description.
+<br/>Go to Testing page for testing guidance. 
